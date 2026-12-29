@@ -34,3 +34,25 @@ Repositori aset 3D orisinal, animasi karakter/robot, serta 6 *scene* animasi cut
 ![Storyboard 6 Shots](Previews/Cutscene/Cutscene_Storyboard_6Shots.jpg)
 ![Subtitle Indonesia](Previews/Cutscene/FinalCheck_Subtitle_Frame.jpg)
 ![Title Card RUSTBORN](Previews/Cutscene/FinalCheck_TitleCard_Frame.jpg)
+
+## Galeri Weapon, Mission Items & 50 Environment Assets
+
+### Weapon, Core Cell & Collectibles
+![Weapon & Collectible Lineup](Previews/Weapons/01_Weapon_Collectible_Lineup.jpg)
+![Core Cell Modular States](Previews/Weapons/M01_CoreCell_States.jpg)
+
+### Katalog 50 Aset Environment Custom (Batch 01 & Batch 02 — 50/50 PASS)
+![Master Lineup 50 Aset Environment](Previews/Environment/00_Combined_Master_Lineup_50_Assets.jpg)
+![Doorway Fit Wall-Ceiling](Previews/Environment/01_Door_Fit_D01_D02_D05_WallCeiling.jpg)
+![Modular Pipes & Exhaust Fan](Previews/Environment/03_Modular_Pipes_Cables_ExhaustFan.jpg)
+![Stealth Grass V03 Scale](Previews/Environment/04_StealthGrass_Player_Scale.jpg)
+![Core Chamber Assembly](Previews/Environment/Env05_Core_Chamber.jpg)
+![Robot Maintenance Room](Previews/Environment/Env04_Robot_Maintenance_Room.jpg)
+
+## Panduan Membuka File Blender
+Seluruh 24 file `.blend` telah di-`pack_all` (tekstur tertanam langsung di dalam `.blend`). Baca panduan ringkas di [`Blender/README_Cara_Buka_Blender.md`](Blender/README_Cara_Buka_Blender.md).
+
+## Tautan Video & Build
+- **Repositori Unity (Game Interaktif + Integrasi Cutscene WebGL):** [https://github.com/Game-Cerdas/Rustborn](https://github.com/Game-Cerdas/Rustborn)
+- **Video Intro Cutscene Master 1080p (.mp4):** *(Tautkan GitHub Release / Google Drive di sini setelah upload)*
+- **Video Demonstrasi Proyek (.mp4):** *(Tautkan YouTube / Google Drive di sini setelah perekaman)*
