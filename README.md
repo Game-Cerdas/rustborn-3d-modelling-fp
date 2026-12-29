@@ -19,3 +19,18 @@ Repositori aset 3D orisinal, animasi karakter/robot, serta 6 *scene* animasi cut
 - `Blender/04_Environment_HeroSamples/` — 8 sampel *hero asset* dari katalog 50 aset environment modular (dilengkapi *collision proxy* `COL_*` & *socket/anchor*).
 - `Previews/` — Render aktual dari Blender 5.2 LTS.
 - `Docs/` — PRD Cutscene Intro & ringkasan QA aset environment.
+
+## Galeri Karakter, Robot & Intro Cutscene
+
+### Karakter Utama & 5 Unit Robot (Rigged)
+![Lineup Karakter & Robot](Previews/Characters/00_Lineup_Revised.jpg)
+![Before vs Revised Controller](Previews/Characters/Before_vs_Revised_Controller.jpg)
+
+### Animasi Player & Paired Takedown (Cabut Baterai)
+![Animasi Dasar Player](Previews/Characters/AnimationPreview_Player_BasicMoves.jpg)
+![Paired Takedown](Previews/Characters/10_Updated_Takedown_Compat.jpg)
+
+### Intro Cutscene 3D (78 Detik — 6 Scene `.blend`)
+![Storyboard 6 Shots](Previews/Cutscene/Cutscene_Storyboard_6Shots.jpg)
+![Subtitle Indonesia](Previews/Cutscene/FinalCheck_Subtitle_Frame.jpg)
+![Title Card RUSTBORN](Previews/Cutscene/FinalCheck_TitleCard_Frame.jpg)
