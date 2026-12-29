@@ -38,6 +38,8 @@ Repositori aset 3D orisinal, animasi karakter/robot, serta 6 *scene* animasi cut
 - `Blender/03_Weapons_MissionItems/` — 6 file `.blend` senjata & objek misi (*Scavenger Recurve Bow*, *Standard Arrow*, *Quiver*, *Rocks*, *Core Cell* modular, *Robot Battery Cartridge*).
 - `Blender/04_Environment_HeroSamples/` — 8 sampel *hero asset* dari katalog 50 aset environment modular (dilengkapi *collision proxy* `COL_*` & *socket/anchor*).
 - `Previews/` — Render aktual dari Blender 5.2 LTS.
+- `Video/Shots/` — Render MP4 1080p Shot 02, 05, dan 06 versi terbaru (tanpa suara), bahan untuk video master.
+- `Presentation/` — PPT presentasi final project.
 - `Docs/` — PRD Cutscene Intro & ringkasan QA aset environment.
 
 ## Galeri Karakter, Robot & Intro Cutscene
@@ -74,5 +76,7 @@ Seluruh 27 file `.blend` telah di-`pack_all` (tekstur tertanam langsung di dalam
 
 ## Tautan Video & Build
 - **Repositori Unity (Game Interaktif + Integrasi Cutscene WebGL):** [https://github.com/Game-Cerdas/Rustborn](https://github.com/Game-Cerdas/Rustborn)
+- **Render shot terbaru (.mp4, tanpa suara):** [Shot 02](Video/Shots/Shot02_SangPencari.mp4), [Shot 05](Video/Shots/Shot05_TaktikStealth.mp4), [Shot 06](Video/Shots/Shot06_LockdownTitle.mp4)
+- **PPT presentasi:** [PPT_RUSTBORN_Video_Animasi.pptx](Presentation/PPT_RUSTBORN_Video_Animasi.pptx)
 - **Video Intro Cutscene Master 1080p (.mp4):** *(Tautkan GitHub Release / Google Drive di sini setelah upload)*
 - **Video Demonstrasi Proyek (.mp4):** *(Tautkan YouTube / Google Drive di sini setelah perekaman)*
