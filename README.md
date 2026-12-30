@@ -4,12 +4,12 @@ Repositori aset 3D orisinal, animasi karakter/robot, serta 7 *scene* animasi cut
 
 - **Repositori Game Unity (Final Project mata kuliah Game Cerdas):** [Game-Cerdas/Rustborn](https://github.com/Game-Cerdas/Rustborn)
 - **Topik Visual:** *Reclaimed Industrial Bunker* (Stylized Low-to-Mid Poly PBR)
-- **Deliverable FP 3D Modelling:** Opsi 2 — Video Animasi 3D, yaitu cutscene intro game RUSTBORN (76 detik, 24 fps, 1.824 frame)
+- **Deliverable FP 3D Modelling:** Opsi 2 — Video Animasi 3D, yaitu cutscene intro game RUSTBORN (76 detik, 24 fps, 1.824 frame, dengan narasi TTS Inggris, BGM/SFX, dan subtitle Indonesia)
 
 ## Anggota Kelompok
 | Nama | NRP | Fokus Kontribusi di Repositori Ini |
 |---|---|---|
-| **Muhammad Farhan** | `5054241018` | Karakter *Rust Scavenger*, 5 Robot Rigged, Paired Takedown, & 6-Shot Intro Cutscene 3D |
+| **Muhammad Farhan** | `5054241018` | Karakter *Rust Scavenger*, 5 Robot Rigged, Paired Takedown, Intro Cutscene 3D, & Narasi TTS |
 | **Muhammad Fathur Aziz** | `5054241043` | Weapon & Mission Items (*Bow*, *Core Cell*, *Battery*), Hero Environment Assets, & Dokumentasi QA |
 
 ## Spesifikasi Opsi 2: Video Animasi 3D
@@ -17,9 +17,9 @@ Repositori aset 3D orisinal, animasi karakter/robot, serta 7 *scene* animasi cut
 |---|---|
 | Durasi minimal 60 detik | 76 detik, terdiri dari 7 adegan (`Blender/01_Cutscene_7Adegan/`) |
 | Minimal 5 objek 3D hasil pemodelan sendiri | Karakter utama, anak panah, quiver, busur, dan batu |
-| Animasi objek, kamera, atau karakter | Animasi karakter dan robot dengan *armature*, animasi memanah dan melempar batu, serta 32 sudut kamera |
+| Animasi objek, kamera, atau karakter | Animasi karakter dan robot dengan *armature* (39 bone), animasi memanah dan melempar batu, serta 32 sudut kamera |
 | Material, tekstur, dan pencahayaan | Tekstur PBR, lampu *key* dan *rim* di adegan karakter dan robot, *depth of field*, dan *motion blur*, dirender dengan EEVEE |
-| Hasil akhir MP4 | [RUSTBORN_Cutscene_Intro.mp4](Video/RUSTBORN_Cutscene_Intro.mp4) (1080p, dengan suara dan subtitle) |
+| Hasil akhir MP4 | [RUSTBORN_Cutscene_Intro.mp4](Video/RUSTBORN_Cutscene_Intro.mp4) (1080p, narasi TTS Inggris, BGM/SFX, dan subtitle Indonesia) |
 
 ### Lima Objek Utama
 ![Lima objek 3D utama](Previews/Weapons/02_Lima_Objek_Utama.jpg)
@@ -84,6 +84,6 @@ Seluruh 34 file `.blend` telah di-`pack_all` (tekstur tertanam langsung di dalam
 ## Tautan Video & Build
 - **Repositori Unity (Game Interaktif + Integrasi Cutscene WebGL):** [https://github.com/Game-Cerdas/Rustborn](https://github.com/Game-Cerdas/Rustborn)
 - **Render shot versi awal (.mp4, tanpa suara):** [Shot 02](Video/Shots/Shot02_SangPencari.mp4), [Shot 05](Video/Shots/Shot05_TaktikStealth.mp4), [Shot 06](Video/Shots/Shot06_LockdownTitle.mp4)
-- **PPT presentasi:** [PPT_RUSTBORN_Video_Animasi.pptx](Presentation/PPT_RUSTBORN_Video_Animasi.pptx)
-- **Video Intro Cutscene Master 1080p (.mp4):** [RUSTBORN_Cutscene_Intro.mp4](Video/RUSTBORN_Cutscene_Intro.mp4)
+- **PPT presentasi (21 slide, sinkron 7 adegan & TTS):** [PPT_RUSTBORN_Video_Animasi.pptx](Presentation/PPT_RUSTBORN_Video_Animasi.pptx)
+- **Video Intro Cutscene Master 1080p (.mp4, 76 detik + TTS + subtitle ID):** [RUSTBORN_Cutscene_Intro.mp4](Video/RUSTBORN_Cutscene_Intro.mp4)
 - **Video Demonstrasi Proyek (.mp4):** *(Tautkan YouTube / Google Drive di sini setelah perekaman)*
