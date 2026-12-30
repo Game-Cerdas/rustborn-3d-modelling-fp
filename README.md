@@ -49,7 +49,7 @@ Repositori Final Project Pemodelan 3D (**Opsi 2 — Video Animasi 3D**), berisi 
 
 ## Struktur Repositori
 - `Video/` — Video final cutscene intro ([RUSTBORN_Cutscene_Intro.mp4](Video/RUSTBORN_Cutscene_Intro.mp4)) dan subtitle Indonesia ([RUSTBORN_Cutscene_Intro.srt](Video/RUSTBORN_Cutscene_Intro.srt)).
-- `Presentation/` — Slide presentasi akhir ([PPT_RUSTBORN_Video_Animasi.pptx](Presentation/PPT_RUSTBORN_Video_Animasi.pptx), 21 slide).
+- `Presentation/` — Slide presentasi akhir ([PPT_RUSTBORN_Video_Animasi.pptx](Presentation/PPT_RUSTBORN_Video_Animasi.pptx), 22 slide).
 - `Blender/01_Cutscene_7Adegan/` — 7 file `.blend` adegan video final 76 detik (seluruh tekstur *packed*).
 - `Blender/02_Characters_Robots_Rigged/` — 6 file `.blend` karakter utama & 5 robot *rigged* yang tampil di cutscene.
 - `Blender/03_Weapons_MissionItems/` — 5 file `.blend` perlengkapan & objek misi (*Bow*, *Arrow*, *Quiver*, *Rocks*, *Core Cell*).
@@ -61,5 +61,5 @@ Seluruh 26 file `.blend` telah di-`pack_all` (tekstur tertanam di dalam file `.b
 
 ## Tautan Utama
 - **Video Cutscene Final 1080p (.mp4, 76 detik + TTS + subtitle ID):** [RUSTBORN_Cutscene_Intro.mp4](Video/RUSTBORN_Cutscene_Intro.mp4)
-- **PPT Presentasi Akhir (21 slide):** [PPT_RUSTBORN_Video_Animasi.pptx](Presentation/PPT_RUSTBORN_Video_Animasi.pptx)
+- **PPT Presentasi Akhir (22 slide):** [PPT_RUSTBORN_Video_Animasi.pptx](Presentation/PPT_RUSTBORN_Video_Animasi.pptx)
 - **Repositori Game Unity:** [https://github.com/Game-Cerdas/Rustborn](https://github.com/Game-Cerdas/Rustborn)
